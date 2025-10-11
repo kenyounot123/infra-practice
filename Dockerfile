@@ -51,4 +51,5 @@ USER 1000:1000
 
 # Start server via Thruster by default, this can be overwritten at runtime
 EXPOSE 80
+ENTRYPOINT ["/rails/bin/docker-entrypoint"]
 CMD ["./bin/thrust", "./bin/rails", "server"]
